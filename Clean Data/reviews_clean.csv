@@ -1,0 +1,247 @@
+review_id,order_id,rating,review_text
+R0001,O0263,2.0,Great quality for the price.
+R0002,O0074,5.0,Stopped working after a week.
+R0003,O0401,4.0,Great quality for the price.
+R0004,O0065,1.0,"Not bad, but could be better."
+R0005,O0399,3.0,Packaging was nice.
+R0006,O0197,5.0,Great quality for the price.
+R0007,O0310,2.0,Stopped working after a week.
+R0008,O0231,3.0,Packaging was nice.
+R0009,O0228,1.0,Value for money.
+R0010,O0071,5.0,Packaging was nice.
+R0011,O0204,3.0,No review
+R0012,O0143,2.0,Works exactly as expected.
+R0013,O0014,2.0,Would recommend it.
+R0014,O0266,4.0,Five stars from me.
+R0015,O0288,1.0,Very happy with this purchase.
+R0016,O0397,3.0,Product matched the description.
+R0017,O0229,2.0,Value for money.
+R0018,O0147,4.0,"Not bad, but could be better."
+R0019,O0063,2.0,Could improve the finish.
+R0020,O0038,4.0,"Good product, quick delivery."
+R0021,O0461,4.0,Works exactly as expected.
+R0022,O0415,3.0,Stopped working after a week.
+R0023,O0178,1.0,A little smaller than expected.
+R0024,O0278,3.0,Five stars from me.
+R0025,O0154,2.0,Product matched the description.
+R0026,O0364,2.0,Comfortable and easy to use.
+R0027,O0186,5.0,"Not bad, but could be better."
+R0028,O0063,2.0,Comfortable and easy to use.
+R0029,O0072,2.0,Comfortable and easy to use.
+R0030,O0253,1.0,Packaging was nice.
+R0031,O0284,5.0,Packaging was nice.
+R0032,O0240,5.0,"Good product, quick delivery."
+R0033,O0314,1.0,Works exactly as expected.
+R0034,O0159,4.0,Product matched the description.
+R0035,O0369,4.0,A little smaller than expected.
+R0036,O0211,4.0,No review
+R0037,O0295,1.0,"Good product, quick delivery."
+R0038,O0498,3.0,Stopped working after a week.
+R0039,O0038,4.0,Would recommend it.
+R0040,O0349,5.0,Packaging was nice.
+R0041,O0066,5.0,Stopped working after a week.
+R0042,O0301,2.0,Comfortable and easy to use.
+R0043,O0495,2.0,Decent quality and useful.
+R0044,O0258,1.0,Could improve the finish.
+R0045,O0064,5.0,"Good product, quick delivery."
+R0046,O0156,2.0,"Good product, quick delivery."
+R0047,O0166,2.0,Packaging was nice.
+R0048,O0486,5.0,Five stars from me.
+R0049,O0146,1.0,Very happy with this purchase.
+R0050,O0101,5.0,Very happy with this purchase.
+R0051,O0065,3.0,Value for money.
+R0052,O0274,1.0,A little smaller than expected.
+R0053,O0329,2.0,Value for money.
+R0054,O0483,5.0,"Good product, quick delivery."
+R0055,O0088,5.0,Product matched the description.
+R0057,O0432,5.0,Great quality for the price.
+R0058,O0423,1.0,Works exactly as expected.
+R0059,O0024,5.0,Very happy with this purchase.
+R0060,O0334,2.0,Comfortable and easy to use.
+R0061,O0293,4.0,Value for money.
+R0062,O0328,1.0,Would recommend it.
+R0063,O0456,5.0,Very happy with this purchase.
+R0064,O0329,3.0,Would recommend it.
+R0065,O0126,4.0,Very happy with this purchase.
+R0066,O0233,1.0,Product matched the description.
+R0067,O0031,2.0,Would recommend it.
+R0068,O0213,4.0,Would recommend it.
+R0069,O0105,3.0,Value for money.
+R0070,O0074,3.0,Could improve the finish.
+R0071,O0368,3.0,Product matched the description.
+R0072,O0441,3.0,Decent quality and useful.
+R0073,O0067,3.0,A little smaller than expected.
+R0074,O0288,1.0,Packaging was nice.
+R0075,O0124,4.0,Works exactly as expected.
+R0076,O0137,4.0,"Not bad, but could be better."
+R0078,O0149,4.0,Could improve the finish.
+R0079,O0316,4.0,"Not bad, but could be better."
+R0080,O0493,2.0,Could improve the finish.
+R0081,O0168,5.0,Product matched the description.
+R0082,O0161,2.0,Comfortable and easy to use.
+R0083,O0082,4.0,A little smaller than expected.
+R0084,O0240,4.0,Five stars from me.
+R0085,O0158,4.0,Great quality for the price.
+R0086,O0047,4.0,A little smaller than expected.
+R0087,O0235,2.0,"Not bad, but could be better."
+R0088,O0299,3.0,Great quality for the price.
+R0089,O0026,3.0,Would recommend it.
+R0090,O0306,4.0,Very happy with this purchase.
+R0092,O0056,4.0,"Good product, quick delivery."
+R0093,O0452,3.0,Product matched the description.
+R0094,O0188,4.0,Packaging was nice.
+R0095,O0024,4.0,Great quality for the price.
+R0096,O0292,5.0,"Not bad, but could be better."
+R0097,O0186,5.0,Very happy with this purchase.
+R0098,O0038,4.0,A little smaller than expected.
+R0099,O0231,5.0,Very happy with this purchase.
+R0100,O0423,5.0,Stopped working after a week.
+R0101,O0313,1.0,"Good product, quick delivery."
+R0102,O0500,1.0,Decent quality and useful.
+R0103,O0192,3.0,A little smaller than expected.
+R0104,O0481,3.0,Comfortable and easy to use.
+R0105,O0074,2.0,Value for money.
+R0106,O0261,4.0,A little smaller than expected.
+R0107,O0021,1.0,Great quality for the price.
+R0108,O0071,3.0,Comfortable and easy to use.
+R0109,O0243,5.0,Would recommend it.
+R0110,O0077,5.0,Five stars from me.
+R0111,O0264,2.0,great product
+R0112,O0477,5.0,Packaging was nice.
+R0113,O0084,4.0,Value for money.
+R0114,O0379,3.0,Value for money.
+R0115,O0173,5.0,Could improve the finish.
+R0116,O0261,5.0,Would recommend it.
+R0117,O0363,5.0,Very happy with this purchase.
+R0118,O0244,1.0,Packaging was nice.
+R0119,O0170,1.0,Decent quality and useful.
+R0120,O0299,3.0,Comfortable and easy to use.
+R0121,O0461,1.0,Value for money.
+R0122,O0243,3.0,Stopped working after a week.
+R0123,O0401,5.0,Value for money.
+R0124,O0117,1.0,Value for money.
+R0125,O0246,2.0,A little smaller than expected.
+R0126,O0323,5.0,Comfortable and easy to use.
+R0127,O0431,4.0,"Good product, quick delivery."
+R0128,O0421,2.0,Great quality for the price.
+R0129,O0294,1.0,"Not bad, but could be better."
+R0130,O0010,4.0,Packaging was nice.
+R0131,O0215,2.0,Decent quality and useful.
+R0132,O0354,2.0,Decent quality and useful.
+R0133,O0257,5.0,Five stars from me.
+R0134,O0242,1.0,Product matched the description.
+R0135,O0071,5.0,"Not bad, but could be better."
+R0136,O0288,3.0,Stopped working after a week.
+R0137,O0245,5.0,Decent quality and useful.
+R0138,O0161,2.0,Would recommend it.
+R0139,O0468,5.0,Packaging was nice.
+R0140,O0280,3.0,Stopped working after a week.
+R0141,O0396,3.0,"GOOD quality, works well."
+R0142,O0248,2.0,"Not bad, but could be better."
+R0143,O0143,5.0,Very happy with this purchase.
+R0144,O0116,3.0,Comfortable and easy to use.
+R0145,O0148,2.0,Product matched the description.
+R0146,O0361,4.0,Packaging was nice.
+R0147,O0246,3.0,A little smaller than expected.
+R0148,O0479,3.0,Very happy with this purchase.
+R0149,O0063,5.0,Stopped working after a week.
+R0150,O0279,4.0,Five stars from me.
+R0151,O0203,3.0,Comfortable and easy to use.
+R0152,O0412,2.0,Very happy with this purchase.
+R0153,O0022,3.0,Product matched the description.
+R0154,O0041,3.0,Five stars from me.
+R0155,O0227,3.0,Product matched the description.
+R0156,O0246,2.0,"Not bad, but could be better."
+R0157,O0424,5.0,Very happy with this purchase.
+R0158,O0478,5.0,Product matched the description.
+R0159,O0140,2.0,Works exactly as expected.
+R0160,O0316,5.0,"Not bad, but could be better."
+R0161,O0125,1.0,Stopped working after a week.
+R0162,O0464,5.0,"Not bad, but could be better."
+R0163,O0327,2.0,Great quality for the price.
+R0164,O0052,4.0,Packaging was nice.
+R0165,O0368,4.0,Works exactly as expected.
+R0166,O0349,2.0,Great quality for the price.
+R0167,O0494,5.0,Five stars from me.
+R0168,O0081,4.0,Stopped working after a week.
+R0169,O0479,4.0,Would recommend it.
+R0170,O0334,2.0,Comfortable and easy to use.
+R0172,O0147,1.0,Five stars from me.
+R0173,O0394,1.0,Stopped working after a week.
+R0174,O0294,2.0,A little smaller than expected.
+R0175,O0379,1.0,Five stars from me.
+R0176,O0472,2.0,Decent quality and useful.
+R0177,O0452,2.0,Five stars from me.
+R0178,O0471,1.0,Could improve the finish.
+R0179,O0204,4.0,"Good product, quick delivery."
+R0180,O0480,3.0,Five stars from me.
+R0181,O0020,1.0,Very happy with this purchase.
+R0182,O0291,5.0,Works exactly as expected.
+R0183,O0476,3.0,Very happy with this purchase.
+R0184,O0233,5.0,A little smaller than expected.
+R0185,O0253,2.0,Could improve the finish.
+R0186,O0259,4.0,Very happy with this purchase.
+R0187,O0099,1.0,Packaging was nice.
+R0188,O0084,4.0,Stopped working after a week.
+R0189,O0132,2.0,Great quality for the price.
+R0190,O0378,3.0,Comfortable and easy to use.
+R0191,O0152,5.0,Stopped working after a week.
+R0192,O0388,2.0,"Good product, quick delivery."
+R0193,O0313,4.0,Could improve the finish.
+R0194,O0219,5.0,Packaging was nice.
+R0195,O0045,4.0,Stopped working after a week.
+R0196,O0049,2.0,"Good product, quick delivery."
+R0197,O0245,3.0,Five stars from me.
+R0198,O0128,1.0,Very happy with this purchase.
+R0199,O0197,2.0,Would recommend it.
+R0200,O0386,3.0,Packaging was nice.
+R0201,O0155,5.0,Product matched the description.
+R0202,O0294,1.0,Very happy with this purchase.
+R0203,O0335,3.0,Product matched the description.
+R0204,O0121,1.0,Stopped working after a week.
+R0205,O0061,4.0,Very happy with this purchase.
+R0206,O0082,4.0,Stopped working after a week.
+R0207,O0258,3.0,Product matched the description.
+R0208,O0061,3.0,Packaging was nice.
+R0209,O0315,2.0,"Not bad, but could be better."
+R0210,O0491,2.0,Would recommend it.
+R0211,O0079,4.0,Good value but  a bit noisy.
+R0212,O0311,3.0,Decent quality and useful.
+R0213,O0360,5.0,Five stars from me.
+R0214,O0242,5.0,Comfortable and easy to use.
+R0215,O0341,2.0,Comfortable and easy to use.
+R0216,O0127,5.0,Could improve the finish.
+R0217,O0404,1.0,A little smaller than expected.
+R0218,O0229,5.0,Product matched the description.
+R0219,O0186,1.0,Five stars from me.
+R0220,O0289,1.0,Great quality for the price.
+R0221,O0425,5.0,Five stars from me.
+R0222,O0259,2.0,Value for money.
+R0223,O0275,2.0,"Good product, quick delivery."
+R0224,O0168,5.0,Would recommend it.
+R0225,O0060,2.0,Product matched the description.
+R0226,O0299,4.0,Works exactly as expected.
+R0227,O0461,5.0,Would recommend it.
+R0228,O0415,1.0,Would recommend it.
+R0229,O0068,5.0,Decent quality and useful.
+R0230,O0234,5.0,Great quality for the price.
+R0231,O0287,4.0,Stopped working after a week.
+R0232,O0414,3.0,Product matched the description.
+R0233,O0012,4.0,Very happy with this purchase.
+R0234,O0419,1.0,Product matched the description.
+R0235,O0112,5.0,Works exactly as expected.
+R0236,O0024,4.0,Packaging was nice.
+R0237,O0359,1.0,A little smaller than expected.
+R0238,O0031,1.0,Five stars from me.
+R0239,O0242,1.0,Very happy with this purchase.
+R0240,O0210,2.0,Comfortable and easy to use.
+R0241,O0070,4.0,Packaging was nice.
+R0242,O0457,4.0,Would recommend it.
+R0243,O0446,4.0,Decent quality and useful.
+R0244,O0042,5.0,"Good product, quick delivery."
+R0245,O0335,3.0,Works exactly as expected.
+R0246,O0092,5.0,Decent quality and useful.
+R0247,O0271,2.0,Product matched the description.
+R0248,O0115,1.0,Comfortable and easy to use.
+R0249,O0012,3.0,Would recommend it.
+R0250,O0345,5.0,Decent quality and useful.
