@@ -1,0 +1,31 @@
+product_id,product_name,category,unit_price
+P001,Wireless Mouse,Electronics,24.99
+P002,Mechanical Keyboard,Electronics,59.99
+P003,USB-C Hub,Electronics,34.5
+P004,Bluetooth Speaker,Electronics,45.0
+P005,Laptop Stand,Accessories,29.99
+P006,Webcam HD,Electronics,39.99
+P007,Phone Charger,Accessories,18.99
+P008,Power Bank 10000mAh,Accessories,27.5
+P009,Desk Lamp,Home Office,32.99
+P010,Notebook Set,Stationery,8.99
+P011,Water Bottle,Lifestyle,15.99
+P012,Coffee Mug,Lifestyle,12.5
+P013,Backpack,Bags,44.99
+P014,Running Shoes,Fashion,69.99
+P015,Cotton T-Shirt,Fashion,19.99
+P016,Jeans,Fashion,49.99
+P017,Yoga Mat,Fitness,22.99
+P018,Resistance Bands,Fitness,14.99
+P019,Cookware Set,Kitchen,79.99
+P020,Air Fryer,Kitchen,89.99
+P021,Bluetooth Earbuds,Electronics,54.99
+P022,Smart Watch,Electronics,99.99
+P023,Phone Case,Accessories,9.99
+P024,Sunglasses,Fashion,25.99
+P025,Wall Clock,Home,21.99
+P026,Cushion Cover,Home,13.99
+P027,Board Game,Toys,29.99
+P028,Puzzle 1000 Pieces,Toys,17.99
+P029,Dog Toy,Pets,7.99
+P030,Cat Bed,Pets,35.99
