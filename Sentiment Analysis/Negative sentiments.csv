@@ -1,0 +1,22 @@
+review_id,order_id,rating,review_text,sentiment
+R0002,O0074,5,Stopped working after a week.,Negative
+R0007,O0310,2,Stopped working after a week.,Negative
+R0011,O0204,3,No review,Negative
+R0022,O0415,3,Stopped working after a week.,Negative
+R0036,O0211,4,No review,Negative
+R0038,O0498,3,Stopped working after a week.,Negative
+R0041,O0066,5,Stopped working after a week.,Negative
+R0100,O0423,5,Stopped working after a week.,Negative
+R0122,O0243,3,Stopped working after a week.,Negative
+R0136,O0288,3,Stopped working after a week.,Negative
+R0140,O0280,3,Stopped working after a week.,Negative
+R0149,O0063,5,Stopped working after a week.,Negative
+R0161,O0125,1,Stopped working after a week.,Negative
+R0168,O0081,4,Stopped working after a week.,Negative
+R0173,O0394,1,Stopped working after a week.,Negative
+R0188,O0084,4,Stopped working after a week.,Negative
+R0191,O0152,5,Stopped working after a week.,Negative
+R0195,O0045,4,Stopped working after a week.,Negative
+R0204,O0121,1,Stopped working after a week.,Negative
+R0206,O0082,4,Stopped working after a week.,Negative
+R0231,O0287,4,Stopped working after a week.,Negative
