@@ -127,6 +127,8 @@ Instead of training a sentiment model from scratch, I used a pre-trained NLP mod
 
 This enabled me to analyze customer satisfaction beyond numerical ratings.
 
+Add Sentiment Column to review table and add to SQL Database. 
+
 ---
 
 ### 5. Prompt Engineering for Complaint Analysis
