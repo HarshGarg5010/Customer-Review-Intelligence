@@ -258,40 +258,19 @@ Visuals included:
 
 This page provides a high-level overview of sales and order performance.
 
-#### Page 2 – Product Experience
-
-**Focus:** Which products require attention?
-
-Visuals included:
-
-- Product-level performance matrix
-- Units sold
-- Return rate
-- Average rating
-- Negative reviews
-- Product performance comparison
-
-This page helps identify products that may be performing well commercially but require further investigation due to poor customer experience.
-
-#### Page 3 – AI Customer Voice
+#### Page 3 – Review
 
 **Focus:** What are customers saying?
 
 Visuals included:
 
-- Sentiment distribution
-- Customer review analysis
-- Review details and ratings
-- Similar-review search results
-- AI-generated customer insights
-
-This page combines NLP outputs and customer feedback to provide a better understanding of customer experience.
+- Sentiment distribution Across Product And Category
+- Customer Sentiment Analysis using Key Influencer Visual
 
 **Interactive filters implemented:**
 
 - Order Date
 - Category
-- Product Name
 - Order Status
 - Sentiment
 
