@@ -1,0 +1,6 @@
+review_id,review_text,rating,sentiment,similarity
+R0231,Stopped working after a week.,4.0,Negative,0.931564
+R0206,Stopped working after a week.,4.0,Negative,0.931564
+R0204,Stopped working after a week.,1.0,Negative,0.931564
+R0195,Stopped working after a week.,4.0,Negative,0.931564
+R0191,Stopped working after a week.,5.0,Negative,0.931564
